@@ -1,0 +1,9 @@
+Product,Category,Quantity,Unit_Price,Revenue
+Laptop,Electronics,2,800,1600
+Phone,Electronics,5,500,2500
+Tablet,Electronics,3,300,900
+Laptop,Electronics,1,800,800
+Phone,Electronics,4,500,2000
+Tablet,Electronics,2,300,600
+Laptop,Electronics,3,800,2400
+Phone,Electronics,6,500,3000
